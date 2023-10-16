@@ -1,7 +1,7 @@
 Welcome to the dslModullandkarte wiki!
 
 
-Steps to Create Langium Project:
+# Steps to Create Langium Project:
 
 - npm update -g
 - npm list -g 
@@ -12,3 +12,10 @@ Steps to Create Langium Project:
 
 - npm run serve
 -- starts the webserver on local machine
+
+
+Pre-requisite for tooling:
+
+- UmLet
+- WireframingTool?
+-
