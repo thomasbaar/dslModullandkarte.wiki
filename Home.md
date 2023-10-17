@@ -14,8 +14,18 @@ Welcome to the dslModullandkarte wiki!
 -- starts the webserver on local machine
 
 
-Pre-requisite for tooling:
+# Pre-requisite for tooling:
 
 - UmLet
-- WireframingTool?
+- drawio (https://app.diagrams.net/) as a wireframe tool
 -
+
+
+
+# Dos and Donts when contributing to this project
+
+## Handling git
+
+- for any modeling artefact (created by e.g. UmLet, drawio) always create a corresponding .pdf file for easy inspection
+
+
