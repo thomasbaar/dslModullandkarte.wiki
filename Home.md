@@ -3,14 +3,14 @@ Welcome to the dslModullandkarte wiki!
 
 # Steps to Create Langium Project:
 
-- npm update -g
-- npm list -g 
+- <code>npm update -g</code>
+- <code>npm list -g 
 -- Be sure, you have +-- generator-langium@2.0.0
 
-- yo langium
+- <code>yo langium</code>
 -- accept defaults
 
-- npm run serve
+- <code>npm run serve</code>
 -- starts the webserver on local machine
 
 
@@ -24,12 +24,12 @@ Welcome to the dslModullandkarte wiki!
 # Workflow for creating the application
 
 ## Using VS code editor
-- open code editor in folder .../mlk
+- open code editor in folder <code>.../mlk</code>
 - open terminal within editor
-- npm run langium:generate  // whenever grammar has changed
-- npm run build
-- F5  // or Run > Start Debugging   for invoking second VS code with extension
-- change a file in mlk/examples/ with suffix .mlk
+- <code>npm run langium:generate</code>  // whenever grammar has changed
+- <code>npm run build</code>
+- <code>F5</code>  // or <code>Run > Start Debugging</code>   for invoking second VS code with extension
+- change a file in <code>mlk/examples/</code> with suffix <code>.mlk</code>
 
 
 
