@@ -36,7 +36,7 @@ Welcome to the dslModullandkarte wiki!
 - open terminal within editor
 - <code>npm run langium:generate</code>  // whenever grammar has changed
 - <code>npm run build:web</code>
-- <code>npm run serve</code>  // server can be stopped via <code>CTR-D</code>
+- <code>npm run serve</code>  // server can be stopped via <code>CTR-C</code>
 - open browser at <code>http://localhost:3000</code>  // or whatever is shown in log of last command
 
 # Dos and Donts when contributing to this project
