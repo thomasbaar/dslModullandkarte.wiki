@@ -21,6 +21,18 @@ Welcome to the dslModullandkarte wiki!
 -
 
 
+# Workflow for creating the application
+
+## Using VS code editor
+- open code editor in folder .../mlk
+- open terminal within editor
+- npm run langium:generate  // whenever grammar has changed
+- npm run build
+- F5  // or Run > Start Debugging   for invoking second VS code with extension
+- change a file in mlk/examples/ with suffix .mlk
+
+
+
 
 # Dos and Donts when contributing to this project
 
