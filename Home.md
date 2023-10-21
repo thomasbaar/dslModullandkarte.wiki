@@ -31,8 +31,13 @@ Welcome to the dslModullandkarte wiki!
 - <code>F5</code>  // or <code>Run > Start Debugging</code>   for invoking second VS code with extension
 - change a file in <code>mlk/examples/</code> with suffix <code>.mlk</code>
 
-
-
+## Using Web editor
+- open code editor in folder <code>.../mlk</code>
+- open terminal within editor
+- <code>npm run langium:generate</code>  // whenever grammar has changed
+- <code>npm run build:web</code>
+- <code>npm run serve</code>  // server can be stopped via <code>CTR-D</code>
+- open browser at <code>http://localhost:3000</code>  // or whatever is shown in log of last command
 
 # Dos and Donts when contributing to this project
 
